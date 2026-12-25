@@ -31,3 +31,4 @@ backend/!**/src/test/**/build/
 
 ### VS Code ###
 backend/.vscode/
+backend/.env
