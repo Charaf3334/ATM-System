@@ -1,1 +1,0 @@
-export const inputClass = "w-full rounded-xl border-2 border-slate-300 px-5 py-4 text-2xl placeholder:text-slate-400 focus:border-[#00ADEE] focus:outline-none"
