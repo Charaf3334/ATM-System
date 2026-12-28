@@ -7,7 +7,7 @@ A Spring Boot ATM REST API backed by PostgreSQL, built primarily as a hands-on p
 - Account creation
 - Card-based login
 - JWT authentication
-- Deposits, withdrawals, and transfers
+- Deposits, withdrawals, and transfers (idempotency-key protected with database row locking)
 - Transaction history
 - Interactive API documentation (`/api/docs`)
 
